@@ -3,6 +3,7 @@ qa.db
 **/qa.db
 **/*qa*.db
 **/test-reports
+.lab8-data/
 
 # Byte-compiled / optimized / DLL files
 __pycache__/

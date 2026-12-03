@@ -1,12 +1,14 @@
-name: Lab 7 - BM25 Retrieval
+name: Lab 7 and Lab 8 - BM25 Retrieval
 
 on:
+  workflow_dispatch:
   push:
     branches:
       - semester-investigation
     paths:
       - ".github/workflows/lab7-retrieval.yml"
       - "scripts/lab7_retrieval.py"
+      - "scripts/lab8_retrieval_evaluation.py"
       - "pyproject.toml"
 
 permissions:
@@ -14,7 +16,7 @@ permissions:
 
 jobs:
   baseline-retrieval:
-    name: Install fork and verify baseline retrieval
+    name: Install fork and run retrieval evaluations
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
@@ -36,3 +38,13 @@ jobs:
 
       - name: Install fork checkout and run baseline case
         run: hatch run python scripts/lab7_retrieval.py
+
+      - name: Run Lab 8 SciFact BM25 quality evaluation
+        run: hatch run python scripts/lab8_retrieval_evaluation.py
+
+      - name: Upload Lab 8 evaluation report
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: lab8-evaluation-report
+          path: lab8_evaluation_report.json
+          if-no-files-found: error
