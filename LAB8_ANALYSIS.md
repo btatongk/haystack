@@ -177,11 +177,11 @@ a production recommendation.
 |---|---|
 | Evaluation implementation | Complete |
 | Local actual numerical results | Complete |
-| GitHub Actions hosted run | Pending: commit/push required |
-| Pull request within fork | Pending: commit/push required |
-| Merged commit on `semester-investigation` | Pending |
-| Final analysis URL | Pending |
-| Individual meaningful commit | Pending because no commit was requested |
+| GitHub Actions hosted run | Complete: [47124612207](https://github.com/btatongk/haystack/actions/runs/47124612207) |
+| Pull request within fork | Not applicable: the approved working branch `semester-investigation` was updated directly, so it cannot be a PR base for itself |
+| Final investigation commit on `semester-investigation` | [`8d65f91f04f1181074dcc766970d70ede01bf367`](https://github.com/btatongk/haystack/commit/8d65f91f04f1181074dcc766970d70ede01bf367) |
+| Final analysis URL | [LAB8_ANALYSIS.md](https://github.com/btatongk/haystack/blob/semester-investigation/LAB8_ANALYSIS.md) |
+| Individual meaningful commits | [`f7b3d8716`](https://github.com/btatongk/haystack/commit/f7b3d871698b255d0bdef66fe0de387e35a78396) implements and reports the evaluation; [`8d65f91f0`](https://github.com/btatongk/haystack/commit/8d65f91f04f1181074dcc766970d70ede01bf367) records the hosted evidence |
 
 **LLM use and verification:** Copilot assisted with scoping, protocol design,
 implementation planning and document drafting. The data source, IDs, metric
