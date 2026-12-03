@@ -85,6 +85,16 @@ on Haystack's real production traffic.
 **Source checkout:** commit
 `ece3a66226abc9bb04d2f3c68168ed675a98aec9`
 
+**Hosted Lab 8 checkout:** commit
+[`f7b3d871698b255d0bdef66fe0de387e35a78396`](https://github.com/btatongk/haystack/commit/f7b3d871698b255d0bdef66fe0de387e35a78396)
+
+**Hosted run:** [GitHub Actions run 47124612207](https://github.com/btatongk/haystack/actions/runs/47124612207)
+
+**Hosted artifact:** [`lab8-evaluation-report`](https://github.com/btatongk/haystack/actions/runs/47124612207),
+artifact ID `15731927776`
+
+**Hosted environment:** `ubuntu-24.04`, Python 3.11, Hatch 1.16.5.
+
 **Local environment:** Windows local runner, Python 3.15 Pylance environment,
 Hatch 1.16.5 test environment.
 
@@ -120,10 +130,12 @@ The differences are small. BM25L returned at least one relevant document for
 two more queries, but neither metric provides a large quality advantage for
 BM25Okapi.
 
-**GitHub Actions evidence:** Pending. The workflow has been extended to run the
-same evaluation on `ubuntu-24.04`, upload the JSON report and accept a manual
-`workflow_dispatch`. No commit or push was made, so no hosted run URL exists yet.
-The workflow must be committed and pushed before this evidence can be collected.
+**GitHub Actions evidence:** Complete. Run
+[47124612207](https://github.com/btatongk/haystack/actions/runs/47124612207)
+completed successfully on `ubuntu-24.04` in 73 seconds. It checked out
+`f7b3d871698b255d0bdef66fe0de387e35a78396`, passed the Lab 7 baseline,
+calculated identical BM25L/BM25Okapi metrics and uploaded
+`lab8_evaluation_report.json` as artifact `15731927776`.
 
 ## 4. Engineering decision
 
